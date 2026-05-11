@@ -20,7 +20,7 @@
                 $array = ["Ana", "Carlos", "João"];
 
                     foreach ($array as $nome) {
-                        echo "Nome: $nome <br>";
+                        echo "Nome: {$nome} <br>";
                     }
 
             ?>
